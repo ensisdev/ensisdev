@@ -66,47 +66,47 @@ AI      : llama.cpp GGUF • Qwen3.5-0.8B LoRA/SFT • tree-sitter RAG
 #### ⚔️ Fight / Competitive
 | Plugin | Stack | What it does |
 |--------|-------|--------------|
-| **EnsPractice** _(lbPractice)_ | Kotlin, multi-module | Queue/ELO/duel/party/spectate/replay — 279 files, most tested repo |
-| **EnsDuels** _(lbDuels)_ | Java 21, PacketEvents | TR duel core, kit/arena editor, prefight-skip |
-| **EnsAimLabs** _(lbAimLabs)_ | Java 17 | Gridshot / Tracking trainer, fake-entity targets |
+| **EnsPractice** | Kotlin, multi-module | Queue/ELO/duel/party/spectate/replay — 279 files, most tested repo |
+| **EnsDuels**  | Java 21, PacketEvents | TR duel core, kit/arena editor, prefight-skip |
+| **EnsAimLabs**  | Java 17 | Gridshot / Tracking trainer, fake-entity targets |
 | **EnsGenPvP** | Kotlin, Paper 1.21.8 | Generator-raid platform, SQL store |
 | **EnsMaceRoulette** | Kotlin, Paper 1.21.4 | Mace minigame, 23 modifiers, jar-ready |
 
 #### 🎮 Minigames
 | Plugin | Stack | What it does |
 |--------|-------|--------------|
-| **EnsBedwars** _(covers lbBedWars)_ | Kotlin, 22 modules | Full BedWars generation |
-| **EnsPillars** _(covers lbPillars)_ | Kotlin + Redis | Pillars of Fortune + network play |
-| **EnsTrap** _(lbTrap)_ | Java 21, Shadow | Entity-trap engine, cage anim, anti-dupe |
-| **EnsTrapPvP** _(lbTrapPVP)_ | Java 17, WG | Trap wars, upgrades, streaks |
+| **EnsBedwars** | Kotlin, 22 modules | Full BedWars generation |
+| **EnsPillars** | Kotlin + Redis | Pillars of Fortune + network play |
+| **EnsTrap**    | Java 21, Shadow | Entity-trap engine, cage anim, anti-dupe |
+| **EnsTrapPvP** | Java 17, WG | Trap wars, upgrades, streaks |
 
 #### 🌾 SMP / Survival
 | Plugin | Stack | What it does |
 |--------|-------|--------------|
 | **EnsSmpCore** | Kotlin, Paper 1.21.11 | AH/orders/mailbox, crates/kits/shards, teams, wager duels, RTP, moderation — ~60 commands |
-| **EnsFarmer** _(lbFarmer)_ | Java 21, 224 files | Placed-farmer automation, 15+ protection/stack hooks |
-| **EnsJobs** _(lbJobs)_ | Kotlin | Action/Condition/Progression engine, dialog UI |
-| **EnsHomes** _(LuxHomes/lbHome)_ | Java | Homes core — active dev |
-| **EnsPlayerWorkers** _(lbPlayerWorkers)_ | Kotlin | Escrow job marketplace, disputes/ratings |
-| **EnsJackPot** _(lbJackPot)_ | — | Jackpot — upcoming |
+| **EnsFarmer**  | Java 21, 224 files | Placed-farmer automation, 15+ protection/stack hooks |
+| **EnsJobs**    | Kotlin | Action/Condition/Progression engine, dialog UI |
+| **EnsHomes**   | Java | Homes core — active dev |
+| **EnsPlayerWorkers** | Kotlin | Escrow job marketplace, disputes/ratings |
+| **EnsJackPot** | — | Jackpot — upcoming |
 
 #### 💰 Economy / Market
 | Plugin | Stack | What it does |
 |--------|-------|--------------|
 | **EnsNightMarket** | Kotlin | Rotating per-player market, floating heads, schedule |
-| **EnsAuctionHouse** _(lbAuctionHouse)_ | Java 17, Redis | Bid/trade/negotiate, Folia + Dialog UI |
-| **EnsPazar** _(SnowPazar)_ | Java 21, SQLite | Lightweight pazar + mailbox + expiry |
-| **EnsYoncaMarket** _(SnowYoncaMarket)_ | Java 21, PAPI | Clover points + farmable fields |
-| **EnsBattlePass** _(lbBattlePass)_ | Java 21 | Seasons/tiers/quests, Oraxen/ItemsAdder |
+| **EnsAuctionHouse** | Java 17, Redis | Bid/trade/negotiate, Folia + Dialog UI |
+| **EnsPazar**  | Java 21, SQLite | Lightweight pazar + mailbox + expiry |
+| **EnsYoncaMarket**  | Java 21, PAPI | Clover points + farmable fields |
+| **EnsBattlePass**  | Java 21 | Seasons/tiers/quests, Oraxen/ItemsAdder |
 
 #### � infrastructure / UI / Fun
 | Plugin | Stack | What it does |
 |--------|-------|--------------|
 | **EnsHolograms** | Kotlin + web Studio | Packet holograms, timelines, Blockbench import |
 | **EnsUI** | Kotlin, Paper 1.21.11 | Display-entity UI framework + editor + resource-pack |
-| **EnsMenu** _(lbMenu)_ | Java 17, Javalin | Menus + web panel/REST, analytics |
+| **EnsMenu**  | Java 17, Javalin | Menus + web panel/REST, analytics |
 | **EnsOptimizationReport** | Kotlin | Tick profiler + HTML report, Folia/Bukkit |
-| **EnsBlackJack** _(lbBlackJack)_ | Java 21 | Display-entity casino blackjack |
+| **EnsBlackJack**  | Java 21 | Display-entity casino blackjack |
 
 ---
 
@@ -157,7 +157,7 @@ Local-first prompt-engineering agent. Not a wrapper — Rust owns execution.
 <details>
 <summary>🇹🇷 Türkçe</summary>
 
-Ben **EnsisDev**, **EnsStudios** kurucusu. Tüm `lb*` işleri `Ens*` olarak topluyorum.
+Ben **EnsisDev**, **EnsStudios** kurucusu.
 
 **Geçmiş:** AiraMC, RecoCraft, Salvorya, Droxia • Project Nova, LBDev • BubiHosting Teknik Destek (aktif).
 
