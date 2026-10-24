@@ -24,7 +24,6 @@
 I'm **EnsisDev** — I build Minecraft systems that survive restart day, dupe attempts, version jumps and 500 players yelling at once.
 
 - 🏢 **Founder, EnsStudios** — plugin / package / bot / web studio. Everything `Ens*` lives here now.
-- 🔄 **Rebrand in progress:** all `lb*` plugins → `Ens*` under EnsStudios. Old names in parentheses below.
 - 🛠️ **Support-hardened:** active `Teknik Destek @ BubiHosting` — I debug production, not just ship it.
 - 📦 **30+ plugins** across fight, minigames, SMP, economy, infra + AI tooling.
 
